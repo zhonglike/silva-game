@@ -1,5 +1,7 @@
 # SILVA · 森语
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 类 **LAAS**（[Braffolk/fable5-world-demo](https://github.com/Braffolk/fable5-world-demo)）的全程序化 3D 开放世界探索游戏。
 **零外部素材**——每一棵树、每一座山、每一条河、每一片云都由代码在启动时生成，同一个种子会还原出同一个世界。
 
